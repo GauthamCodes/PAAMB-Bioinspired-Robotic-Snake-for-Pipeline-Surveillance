@@ -23,11 +23,9 @@ PAAMB is a pipeline inspection robot featuring:
 |-----------|-------|
 | **Robot Assembly Overview** | ![Robot Assembly](media/01-robot-assembly.jpeg) |
 | **Servo Motor Layout** | ![Servo Assembly](media/06-servo-assembly-detail.jpeg) |
-| **Electronics & Wiring** | ![Electronics](media/07-electronics-wiring.jpeg) |
 | **Horizontal Servo Array** | ![Servo Array](media/04-servo-assembly-horizontal.jpeg) |
 | **Robot Chassis Build** | ![Chassis](media/22-robot-chassis-assembly.jpeg) |
 | **Joint Detail** | ![Joint](media/23-robot-joint-detail.jpeg) |
-| **Motor Components** | ![Motors](media/24-motor-components.jpeg) |
 | **Final Assembly** | ![Final](media/28-final-assembly.jpeg) |
 
 ### Structural Design & Analysis
@@ -35,7 +33,6 @@ PAAMB is a pipeline inspection robot featuring:
 | Analysis | Image |
 |----------|-------|
 | **FEA Stress Analysis** | ![FEA](media/05-structural-fea-analysis.jpeg) |
-| **Structural Component** | ![Structure](media/26-structural-component.jpeg) |
 | **Assembly Progress** | ![Progress](media/27-assembly-progress.jpeg) |
 
 ### Robot Testing & Deployment
@@ -46,7 +43,6 @@ PAAMB is a pipeline inspection robot featuring:
 | **Robot in Lab** | ![Lab](media/20-robot-in-lab.jpeg) |
 | **Robot Assembled** | ![Assembled](media/09-robot-assembled.jpeg) |
 | **With Servos Mounted** | ![With Servos](media/15-robot-with-servos.jpeg) |
-| **Setup & Testing** | ![Testing](media/13-robot-setup-testing.jpeg) |
 | **Testing Environment** | ![Environment](media/17-robot-testing-environment.jpeg) |
 
 ### Motion Control Demonstrations
@@ -60,11 +56,12 @@ PAAMB is a pipeline inspection robot featuring:
 | **Rectilinear Gait** | [Watch](media/05-rectilinear-gait.mp4) | Concertina-style movement |
 
 **Additional motion demos:**
-- [Obstacle Navigation](media/06-obstacle-navigation.mp4)
-- [Smooth Traverse](media/07-smooth-traverse.mp4)
 - [Motion Control](media/08-motion-control.mp4)
 - [Forward Movement](media/11-forward-movement.mp4)
 - [Turn Sequence](media/12-turn-sequence.mp4)
+- [Gait Demonstration](media/02-gait-demonstration.mp4)
+- [Snake Gait Motion](media/03-snake-gait-motion.mp4)
+- [Prototype with added wheels](media/prototype%20concept%20-%20added%20wheels.mp4)
 
 ### Dashboard Interface
 
@@ -77,18 +74,11 @@ The **PAAMB Control Dashboard** provides real-time monitoring and control:
 | **Edge/Defect Overlay** | ![Edge Detection](media/08-dashboard-edge-defect.jpeg) |
 | **Mobile Control UI** | ![Mobile](media/11-dashboard-mobile-control.jpeg) |
 | **Active Control Mode** | ![Control](media/16-dashboard-active-control.jpeg) |
-| **Full Dashboard Interface** | ![Full](media/21-dashboard-full-interface.jpeg) |
 | **Sensor Data Display** | ![Sensors](media/14-dashboard-sensor-data.jpeg) |
-| **Telemetry Readout** | ![Telemetry](media/18-sensor-telemetry-display.jpeg) |
 | **Motor Control Panel** | ![Motors](media/19-motor-control-interface.jpeg) |
 
 **Video demonstration:**
 - [Live Stream Capture](media/10-live-stream-capture.mp4)
-- [Defect Detection Demo](media/09-defect-detection-demo.mp4)
-
-**Sensor telemetry display:**
-- [Gait Demonstration](media/02-gait-demonstration.mp4)
-- [Snake Gait Motion](media/03-snake-gait-motion.mp4)
 
 ---
 
@@ -250,7 +240,7 @@ python dashboard_app.py
 ## 📋 Project Structure
 
 ```
-defect_detector/
+PAAMB-Bioinspired-Robotic-Snake-for-Pipeline-Surveillance/
 ├── paamb_cam/
 │   └── paamb_cam.ino           # ESP32-CAM MJPEG streamer
 ├── paamb_motor/
@@ -260,10 +250,10 @@ defect_detector/
 ├── esp32_cam/
 │   └── esp32_cam_stream_reference.ino  # Reference implementation
 ├── design/
-│   ├── NOSE_SERVO_HOLDER.stl
-│   ├── NOSE_CAP_ESP32-CAM_.stl
-│   ├── ESP32-CAM_HOLDER.stl
-│   └── ESP32-CAM_HALF.stl
+│   ├── NOSE SERVO HOLDER.stl
+│   ├── NOSE CAP ESP32-CAM_.stl
+│   ├── ESP32-CAM HOLDER.stl
+│   └── ESP32-CAM HALF.stl
 ├── media/                      # Gallery images & videos (see above)
 ├── dashboard_app.py            # Flask web server + TFLite inference
 ├── model.tflite               # Edge Impulse FOMO model (96×96 input)
@@ -313,7 +303,7 @@ This project demonstrates:
 
 ## Design Credits
 
-- **Prototype wheels**: The wheels (see media entry "prototype concept - added wheels") were added as a late prototype after feedback from college reviewers that wheels could improve traversal speed. The wheels were designed by the PAAMB team and included for experimental speed testing.
+- **Prototype wheels**: The wheels (see the [wheels prototype video](media/prototype%20concept%20-%20added%20wheels.mp4)) were added as a late prototype after feedback from college reviewers that wheels could improve traversal speed. The wheels were designed by the PAAMB team and included for experimental speed testing.
 
 - **Adapted components**: The base plate and 2D servo mount were adapted from the WillDonaldson "Robotic-Snake" repository (only the base plate and 2D servo mount were used):
    https://github.com/WillDonaldson/Robotic-Snake/tree/master/2D%20Snake%20Components
